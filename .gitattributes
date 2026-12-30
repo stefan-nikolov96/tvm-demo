@@ -1,4 +1,2 @@
 * text=auto eol=lf
-*.cmd text eol=crlf
 *.wasm binary
-*.bin binary

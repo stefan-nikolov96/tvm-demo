@@ -1,9 +1,16 @@
-[workspace]
-members = ["sha256-preimage"]
-resolver = "3"
+[package]
+name = "usdc-proof"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+alloy-primitives = { version = "1", default-features = false, features = ["rlp"] }
+alloy-rlp = "0.3.17"
+alloy-trie = { version = "0.9.9", default-features = false }
 
 [profile.release]
 opt-level = "s"
-lto = true
 strip = true
+lto = true
 panic = "abort"

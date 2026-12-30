@@ -1,7 +1,5 @@
 /.tools/
 /target/
-/legacy/
-**/__pycache__/
 .env
 .env.*
 *.pem
