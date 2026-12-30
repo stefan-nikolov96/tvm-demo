@@ -1,0 +1,20 @@
+[
+  {
+    "supply": 100000,
+    "limit": 100000,
+    "revision": 2,
+    "backed": true
+  },
+  {
+    "supply": 100000,
+    "limit": 70000,
+    "revision": 5,
+    "backed": false
+  },
+  {
+    "supply": 70000,
+    "limit": 70000,
+    "revision": 7,
+    "backed": true
+  }
+]

@@ -1,0 +1,19 @@
+[workspace]
+members = ["protocol", "verifier", "bank", "issuer", "user", "demo"]
+resolver = "3"
+
+[workspace.dependencies]
+candid = "0.10"
+ic-cdk = "0.20"
+serde = { version = "1", features = ["derive"] }
+ed25519-dalek = { version = "2.2", default-features = false, features = ["alloc","fast"] }
+protocol = { path = "protocol" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
+
+[profile.dev]
+debug = 0

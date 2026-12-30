@@ -1,0 +1,9 @@
+[workspace]
+members = ["sha256-preimage"]
+resolver = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
